@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="registrationE.css">
+
+</head>
+
+<body class="body">
+  <form className="formList">
+    <h1>Student Registration Form</h1>
+
+    <p>Email</p>
+    <input type="text" placeholder="Enter Email">
+
+    <p>Student Name</p>
+    <input type="text" placeholder="Enter your Name">
+
+    <p>Registration Number</p>
+    <input type="text" placeholder="Enter Registration number">
+
+    <p>Course</p>
+    <select id="Course" name="courseChoice" value="">
+      <option value="1">Computer Technology</option>
+      <option value="2">Information Technology</option>
+      <option value="3">Computer Science</option>
+      <option value="4">Nursing</option>
+      <option value="5">Applied Mathematics</option>
+      <option value="6">Appled Physics</option>
+    </select>
+
+    <p>Course unit</p>
+    <input type="text" placeholder="Unit">
+
+    <p>Select Year of Study:</p>
+    <select id="year-of-study" name="year-of-study">
+      <option value="1">Year 1 </option>
+      <option value="2">Year 2 </option>
+      <option value="3">Year 3 </option>
+      <option value="4">Year 4 </option>
+      <option value="5">Year 5 </option>
+    </select>
+
+    <div class="gender">
+      <p>Gender</p>
+      <input type="radio" name="gender" value="male">MALE
+      <input type="radio" name="gender" value="female">Female
+    </div>
+
+    <button type="submit"> Submit details</button>
+
+  </form>
+</body>
+
+</html>

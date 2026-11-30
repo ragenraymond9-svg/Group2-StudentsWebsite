@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+h1{
+    text-align:center;
+}
+
+form{
+    padding:20px;
+    width:40%;
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    margin-left:30%;
+}
+p{
+    margin-top:20px;
+    width:100%;
+    text-align:left;
+}
+
+.body {
+    background-image: url(school.jpg);
+    color: aliceblue;
+    
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:50px;
+    box-shadow: inset #000 1px 1px 6px;
+}
+select{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:50px;
+    box-shadow: inset #000 1px 1px 6px;
+
+}
+button{
+    margin-top:30px;
+    padding: 15px;
+    font-weight: bold;
+    border:none;
+    border-radius:10px;
+    background-color: #000;
+    color: #fff;
+}
+button:hover{
+    background-color: rgb(54, 48, 48);
+}
+.gender input{
+    width:15px;
+}
