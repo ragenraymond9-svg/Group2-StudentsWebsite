@@ -57,3 +57,14 @@ button:hover{
 .gender input{
     width:15px;
 }
+
+footer{
+    background-color: #000;
+}
+
+footer h4{
+    text-align:center;
+}
+footer p{
+    text-align: center;
+}
