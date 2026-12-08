@@ -7,9 +7,12 @@ const submitForm = ()=>{
         error.className = 'error';
         return false;
     }
+    error.textContent="Data successfully submitted"; 
+    error.className = 'success';
 }
 
 form.addEventListener('submit', (event)=>{
     event.preventDefault();
     submitForm();
+
 });
